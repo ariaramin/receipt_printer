@@ -6,7 +6,7 @@ routing so it can run below a GitHub Pages project path.
 
 ## Local release gate
 
-The release was checked with Flutter 3.47.0 stable and Dart 3.13.0:
+The 1.0.0 release was checked with Flutter 3.47.0 stable and Dart 3.13.0:
 
 - package and example dependency resolution passed;
 - formatting and static analysis passed;

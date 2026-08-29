@@ -58,7 +58,7 @@ class PubDevButton extends StatelessWidget {
                     borderRadius: BorderRadius.circular(8),
                   ),
                   child: const Text(
-                    'v0.3.0',
+                    'v1.0.0',
                     style: TextStyle(
                       fontSize: 10,
                       fontWeight: FontWeight.w700,

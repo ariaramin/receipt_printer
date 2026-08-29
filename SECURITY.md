@@ -3,20 +3,21 @@
 ## Scope
 
 `receipt_printer` provides Flutter receipt UI, not payment processing or Bluetooth,
-USB, network-printer or ESC/POS transport. Version 0.3.0 is prepared locally;
-publication and repository ownership have not been verified. No supported-release
-matrix or response-time guarantee is established yet.
+USB, network-printer or ESC/POS transport.
+
+| Version | Supported |
+| --- | --- |
+| 1.x | Yes |
+| < 1.0 | No |
 
 ## Reporting a vulnerability
 
-A private security-reporting channel has not been verified. **Before public
-release**, the maintainer must enable GitHub private vulnerability reporting for
-the confirmed repository and replace this paragraph with the verified reporting
-link or private contact. The configured repository currently returns 404 publicly.
+Use [GitHub private vulnerability reporting](https://github.com/ariaramin/receipt_printer/security/advisories/new)
+for suspected vulnerabilities. Do not include vulnerability details in a public
+issue.
 
 Do not disclose vulnerability details, exploit payloads, credentials or customer
-data in public issues. Until a private route exists, ask the maintainer to enable
-one without disclosing the vulnerability. Issue templates are not private.
+data in public issues. Issue templates are not private.
 
 A report should contain the affected version/revision, environment, impact and a
 minimal reproduction with synthetic data. Do not test against other people's

@@ -1,3 +1,12 @@
+## 1.0.0
+
+First stable release.
+
+- Promoted the verified 0.3 API to stable without breaking changes.
+- Confirmed the package, public API examples, Gallery, documentation, and
+  GitHub Pages deployment as the supported 1.0 baseline.
+- Added a supported-release security policy and private vulnerability reporting.
+
 ## 0.3.0
 
 Published to pub.dev and released on GitHub on 29 August 2026.

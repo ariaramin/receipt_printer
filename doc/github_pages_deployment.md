@@ -31,14 +31,13 @@ root lockfile remains untracked, following library conventions.
 
 ## URL and one-time setup
 
-The current `pubspec.yaml` names `ariaramin/receipt_printer`, so the expected URL is
+The repository is public at
+[github.com/ariaramin/receipt_printer](https://github.com/ariaramin/receipt_printer),
+and the deployed Gallery is
 [https://ariaramin.github.io/receipt_printer/](https://ariaramin.github.io/receipt_printer/).
-On 29 August 2026, the unauthenticated GitHub repository endpoint returned 404.
-That does not distinguish a private repository from a nonexistent one. This
-checkout has no `.git` metadata, so ownership and the real default branch could
-not be verified. The URL is a release target, not a verified deployed site.
+GitHub Pages uses the `main` branch and the GitHub Actions deployment source.
 
-Before publishing:
+For a new repository or fork:
 
 1. Create or confirm the **public** repository and its `main` branch. Confirm the
    repository/homepage/issue URLs in pubspec and the Gallery links match it.
@@ -69,7 +68,8 @@ uses Flutter's default **hash URL strategy**:
 Fragments never reach the static server, so paste, refresh and browser history
 work without rewrites or a `404.html` trampoline. Old clean `/gallery` or `/docs`
 paths are not supported. There is no in-app docs route. Documentation is in the
-repository and the API reference becomes available after pub.dev publication.
+repository; generated API documentation is hosted on
+[pub.dev](https://pub.dev/documentation/receipt_printer/latest/).
 
 For a future custom domain hosted at `/`, change the build's base href and matching
 artifact check together; no router rewrite is necessary. No domain is configured.

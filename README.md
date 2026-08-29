@@ -26,10 +26,8 @@ include an app scaffold or dependencies.
 | --- | --- | --- |
 | ![Classic receipt preset](test/goldens/preset_classicThermal.png) | ![Cinema ticket preset](test/goldens/preset_cinemaTicket.png) | ![Discount coupon preset](test/goldens/preset_discountToken.png) |
 
-Expected deployment: [Receipt Printer Gallery](https://ariaramin.github.io/receipt_printer/).
-This URL follows the configured package metadata; it is **not yet a verified live
-site**. The configured repository returned 404 publicly during release review.
-Run it locally until the maintainer creates or confirms the public repository:
+Open the live [Receipt Printer Gallery](https://ariaramin.github.io/receipt_printer/),
+or run it locally:
 
 ```sh
 cd example
@@ -45,8 +43,13 @@ external links open only on request. No analytics or browser draft storage.
 
 ## Install
 
-Version 0.3.0 is prepared in this checkout; publication is a separate maintainer
-step. For local development:
+Install the stable package from pub.dev:
+
+```sh
+flutter pub add receipt_printer
+```
+
+For local package development:
 
 ```yaml
 dependencies:
@@ -54,7 +57,6 @@ dependencies:
     path: ../receipt-printer
 ```
 
-After a verified pub.dev release, use `flutter pub add receipt_printer`.
 Requires Dart 3.13 and Flutter 3.47 or newer.
 
 ```dart

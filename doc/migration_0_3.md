@@ -20,6 +20,6 @@
 - Gallery replaces Home, Studio and the duplicate example Gallery. `/gallery`
   redirects to `/`; old Studio routes and full-app source export are not retained.
   Old local draft formats are not imported. The Gallery does not persist data.
-- Superseded local files are retained in `.legacy/pre-gallery` for recovery
-  because this workspace has no Git history. They are excluded from analysis,
-  publication and the active app. No code in that directory is executed.
+- Superseded local files are retained in `.legacy/pre-gallery` for historical
+  recovery. They are excluded from analysis, publication and the active app. No
+  code in that directory is executed.
