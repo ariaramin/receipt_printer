@@ -121,7 +121,7 @@ void main() {
       expect(clipboard, controller.api);
       expect(find.text('Copied'), findsWidgets);
       await tester.pumpWidget(const SizedBox());
-    });
+    }, tags: 'golden');
   }
   testWidgets('switch, edit, API and keyboard preset browsing', (tester) async {
     await tester.binding.setSurfaceSize(const Size(1440, 1000));

@@ -42,10 +42,12 @@ jobs:
         working-directory: example
       - run: dart format --output=none --set-exit-if-changed lib test example/lib example/test example/integration_test example/test_driver
       - run: flutter analyze --no-pub
-      - run: flutter test --no-pub
+      # Stored goldens are authored on macOS; Ubuntu still runs every behavior
+      # test plus generated same-run pixel parity below.
+      - run: flutter test --no-pub --exclude-tags golden
       - run: flutter analyze --no-pub
         working-directory: example
-      - run: flutter test --no-pub
+      - run: flutter test --no-pub --exclude-tags golden
         working-directory: example
       - name: Verify generated API pixels
         run: flutter test --no-pub .dart_tool/gallery_generated/parity_test.dart

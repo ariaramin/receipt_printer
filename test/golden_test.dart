@@ -190,6 +190,6 @@ void main() {
         find.byKey(capture),
         matchesGoldenFile('goldens/$name.png'),
       );
-    });
+    }, tags: 'golden');
   }
 }

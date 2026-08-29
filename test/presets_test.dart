@@ -77,7 +77,7 @@ void main() {
         matchesGoldenFile('goldens/preset_${preset.id}.png'),
       );
       debugDisableShadows = true;
-    });
+    }, tags: 'golden');
   }
   testWidgets('preset inheritance and explicit paper overrides', (
     tester,

@@ -123,5 +123,6 @@ void main() {
       await tester.pumpWidget(const SizedBox());
       controller.dispose();
     },
+    tags: 'golden',
   );
 }
