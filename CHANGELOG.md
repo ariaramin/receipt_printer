@@ -1,6 +1,6 @@
 ## 0.3.0
 
-GitHub source release. The package is not yet published to pub.dev.
+Published to pub.dev and released on GitHub on 29 August 2026.
 
 - Consolidated Pages CI with pinned actions, enforced Gallery lockfile, static
   artifact checks and hash routing for project/user sites.

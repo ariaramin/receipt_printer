@@ -40,6 +40,5 @@ The deploy job uses GitHub's `github-pages` environment and official Pages actio
 ## Boundaries
 
 This validation does not cover physical printer/device profiling, native audio
-sessions, a screen-reader session, package publication to pub.dev, or a security
-audit. The package is UI only; applications own payment logic and hardware
-transport.
+sessions, a screen-reader session, or a security audit. The package is UI only;
+applications own payment logic and hardware transport.
