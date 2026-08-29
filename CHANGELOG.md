@@ -1,3 +1,7 @@
+## 1.0.1
+
+- Replaced the package banner with the new receipt printer artwork.
+
 ## 1.0.0
 
 First stable release.

@@ -1,6 +1,6 @@
 name: receipt_printer
 description: Flutter receipt, ticket and coupon UI with printer presets, shaped paper, pull-to-tear motion, QR codes and PNG capture. Not a hardware driver.
-version: 1.0.0
+version: 1.0.1
 homepage: https://github.com/ariaramin/receipt_printer
 repository: https://github.com/ariaramin/receipt_printer
 issue_tracker: https://github.com/ariaramin/receipt_printer/issues
