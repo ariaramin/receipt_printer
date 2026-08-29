@@ -1,0 +1,50 @@
+{
+  "10": {
+    "frames": 377,
+    "interaction_frames": 159,
+    "interaction_wall_ms": 2350,
+    "interaction_build_p95_us": 1471,
+    "interaction_raster_p95_us": 3963,
+    "layout_wall_ms": 126,
+    "capture_wall_ms": 32,
+    "png_bytes": 125063,
+    "capture_ratio": 1,
+    "build_p95_us": 1413,
+    "raster_p95_us": 4058,
+    "over_60hz_budget": 2,
+    "rss_before_capture": 170999808,
+    "rss_after_capture": 275808256
+  },
+  "100": {
+    "frames": 385,
+    "interaction_frames": 154,
+    "interaction_wall_ms": 2374,
+    "interaction_build_p95_us": 1496,
+    "interaction_raster_p95_us": 3912,
+    "layout_wall_ms": 147,
+    "capture_wall_ms": 88,
+    "png_bytes": 743517,
+    "capture_ratio": 1,
+    "build_p95_us": 1376,
+    "raster_p95_us": 3876,
+    "over_60hz_budget": 2,
+    "rss_before_capture": 278495232,
+    "rss_after_capture": 363790336
+  },
+  "1000": {
+    "frames": 375,
+    "interaction_frames": 157,
+    "interaction_wall_ms": 2345,
+    "interaction_build_p95_us": 1101,
+    "interaction_raster_p95_us": 3986,
+    "layout_wall_ms": 273,
+    "capture_wall_ms": 27,
+    "png_bytes": 25214,
+    "capture_ratio": 0.1,
+    "build_p95_us": 985,
+    "raster_p95_us": 3916,
+    "over_60hz_budget": 2,
+    "rss_before_capture": 424116224,
+    "rss_after_capture": 509984768
+  }
+}

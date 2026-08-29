@@ -1,0 +1,58 @@
+{
+  "recorded": "2026-08-27",
+  "environment": {
+    "cpu": "Apple M4",
+    "ramBytes": 17179869184,
+    "os": "macOS 26.6.2 (25G83)",
+    "flutter": "3.47.0",
+    "dart": "3.13.0",
+    "mode": "profile"
+  },
+  "workload": "Terminal shell with a 500px lazy output viewport; three down/up scrolls and host rebuilds per item count; native Metal renderer",
+  "notes": [
+    "One 318.597ms raster spike in the 10-item workload; cause not established. App required manual foregrounding after launcher failure.",
+    "RSS is process-wide, not a retained-heap or leak measurement. No physical-device or web timing claims."
+  ],
+  "summary": {
+    "10": {
+      "frames": 569,
+      "build_p95_us": 400,
+      "raster_p95_us": 1043,
+      "build_max_us": 4245,
+      "raster_max_us": 318597,
+      "over_60hz_budget": 1,
+      "rss_before_bytes": 141754368,
+      "rss_after_bytes": 174669824
+    },
+    "100": {
+      "frames": 572,
+      "build_p95_us": 1569,
+      "raster_p95_us": 1303,
+      "build_max_us": 3465,
+      "raster_max_us": 3788,
+      "over_60hz_budget": 0,
+      "rss_before_bytes": 169623552,
+      "rss_after_bytes": 211927040
+    },
+    "500": {
+      "frames": 569,
+      "build_p95_us": 3790,
+      "raster_p95_us": 1171,
+      "build_max_us": 4699,
+      "raster_max_us": 5610,
+      "over_60hz_budget": 0,
+      "rss_before_bytes": 214876160,
+      "rss_after_bytes": 258392064
+    },
+    "1000": {
+      "frames": 567,
+      "build_p95_us": 3856,
+      "raster_p95_us": 991,
+      "build_max_us": 4853,
+      "raster_max_us": 1325,
+      "over_60hz_budget": 0,
+      "rss_before_bytes": 248676352,
+      "rss_after_bytes": 291586048
+    }
+  }
+}

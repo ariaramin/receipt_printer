@@ -1,0 +1,41 @@
+name: Feature request
+description: Propose a focused improvement to receipt UI, the local gallery, or documentation.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Keep examples synthetic and free of secrets or customer data.
+        The gallery is intended to be local-only. Hardware transport and payment
+        processing are outside the current scope; do not assume a hosted service exists.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: Who needs this, and what cannot they do with the current workflow?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe the smallest useful change and which package API, gallery workflow, or documentation it affects.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Include existing composition slots, configuration, or application-side approaches where relevant.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Describe observable outcomes. Consider generated Dart parity, accessibility and compatibility where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints and trade-offs (optional)
+      description: Note dependencies, migration needs, browser limitations, or privacy implications. Distinguish digital preview from physical printer behavior.

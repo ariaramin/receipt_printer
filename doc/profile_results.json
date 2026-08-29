@@ -1,0 +1,54 @@
+{
+  "recorded": "2026-08-27",
+  "environment": {
+    "cpu": "Apple M4",
+    "ramBytes": 17179869184,
+    "os": "macOS 26.6.2 (25G83)",
+    "flutter": "3.47.0",
+    "dart": "3.13.0",
+    "mode": "profile"
+  },
+  "workload": "Three down/up scrolls and host rebuilds; 500px lazy viewport; native Metal renderer",
+  "summary": {
+    "10": {
+      "frames": 570,
+      "build_p95_us": 522,
+      "raster_p95_us": 1251,
+      "build_max_us": 4054,
+      "raster_max_us": 39414,
+      "over_60hz_budget": 1,
+      "rss_before_bytes": 141492224,
+      "rss_after_bytes": 181698560
+    },
+    "100": {
+      "frames": 567,
+      "build_p95_us": 1430,
+      "raster_p95_us": 1203,
+      "build_max_us": 2318,
+      "raster_max_us": 4479,
+      "over_60hz_budget": 0,
+      "rss_before_bytes": 184320000,
+      "rss_after_bytes": 228851712
+    },
+    "500": {
+      "frames": 570,
+      "build_p95_us": 2301,
+      "raster_p95_us": 862,
+      "build_max_us": 2948,
+      "raster_max_us": 2644,
+      "over_60hz_budget": 0,
+      "rss_before_bytes": 218628096,
+      "rss_after_bytes": 275595264
+    },
+    "1000": {
+      "frames": 572,
+      "build_p95_us": 2943,
+      "raster_p95_us": 571,
+      "build_max_us": 3979,
+      "raster_max_us": 976,
+      "over_60hz_budget": 0,
+      "rss_before_bytes": 278970368,
+      "rss_after_bytes": 316997632
+    }
+  }
+}

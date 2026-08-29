@@ -1,0 +1,93 @@
+name: Gallery — Verify and deploy
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'lib/**'
+      - 'assets/**'
+      - 'test/**'
+      - 'example/**'
+      - 'tool/**'
+      - 'pubspec.yaml'
+      - 'analysis_options.yaml'
+      - '.github/workflows/deploy-gallery.yml'
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gallery-${{ github.event_name == 'pull_request' && github.ref || 'pages' }}
+  cancel-in-progress: true
+
+jobs:
+  verify-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+        with:
+          flutter-version: '3.47.0'
+          channel: stable
+          cache: true
+      - run: flutter --version
+      - run: flutter pub get --no-example
+      - run: flutter pub get --enforce-lockfile
+        working-directory: example
+      - run: dart format --output=none --set-exit-if-changed lib test example/lib example/test example/integration_test example/test_driver
+      - run: flutter analyze --no-pub
+      - run: flutter test --no-pub
+      - run: flutter analyze --no-pub
+        working-directory: example
+      - run: flutter test --no-pub
+        working-directory: example
+      - name: Verify generated API pixels
+        run: flutter test --no-pub .dart_tool/gallery_generated/parity_test.dart
+        working-directory: example
+      - name: Test Pages path and static server behavior
+        run: python3 -m unittest discover -s tool -p 'test_*.py'
+      - name: Determine Pages base href
+        id: pages-path
+        run: echo "base_href=$(python3 tool/pages.py "$GITHUB_REPOSITORY")" >> "$GITHUB_OUTPUT"
+      - name: Build Gallery
+        working-directory: example
+        env:
+          BASE_HREF: ${{ steps.pages-path.outputs.base_href }}
+        run: flutter build web --release --no-pub --no-web-resources-cdn --base-href "$BASE_HREF"
+      - name: Verify production artifact
+        run: python3 tool/pages.py "$GITHUB_REPOSITORY" --build-dir example/build/web
+      - name: Maintainer publish dry run (never publishes)
+        if: github.event_name == 'workflow_dispatch'
+        run: dart pub publish --dry-run
+      - name: Upload Pages artifact
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: example/build/web
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: verify-build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - name: Deploy Gallery
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+      - name: Report deployed URL
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: echo "Gallery deployed to $PAGE_URL" >> "$GITHUB_STEP_SUMMARY"
