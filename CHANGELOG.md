@@ -1,6 +1,6 @@
 ## 0.3.0
 
-Release candidate; not yet verified as published.
+GitHub source release. The package is not yet published to pub.dev.
 
 - Consolidated Pages CI with pinned actions, enforced Gallery lockfile, static
   artifact checks and hash routing for project/user sites.
