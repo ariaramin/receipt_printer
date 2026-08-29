@@ -1,3 +1,8 @@
+## 1.0.2
+
+- Reworked the README around a shorter pub.dev installation and quick start.
+- Added preview images for all nine printer presets.
+
 ## 1.0.1
 
 - Replaced the package banner with the new receipt printer artwork.
